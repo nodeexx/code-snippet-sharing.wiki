@@ -2,7 +2,7 @@
 
 # 🎭 E2E testing via Playwright for main happy paths
 
-- Run in UI mode and uncollapse individual tests to understand primary app use-cases
+- Run in UI mode and uncollapse individual tests to understand primary app use cases
 - With page objects
 - Scripts for running in different modes (headless and UI modes being the most useful)
 
@@ -51,7 +51,7 @@ See [API testing | Playwright](https://playwright.dev/docs/api-testing).
     - Used extensively by the author to ensure good coverage of client and server code using Vitest
 - Contains reusable utilities useful for testing parts of a SvelteKit app
 
-<details><summary>Includes configs for Wallaby.js, which substuntially increases the speed of writing client and server unit tests (not sponsored, author is just a big fan of their products 😋)</summary>
+<details><summary>Includes configs for Wallaby.js, which substantially increases the speed of writing client and server unit tests (not sponsored, author is just a big fan of their products 😋)</summary>
 
 <br />
 <em>Screenshot: Passing component unit tests in VSCode with enabled Wallaby.js</em>
@@ -116,7 +116,7 @@ See `lint*` commands in `package.json`.
 
 # 🚀 Deployment via Northflank
 
-Powerful option for hosting Dockerized apps. Pipelines (CI/CD) and Templates (quick infrastructure stack replication via IaC) are their killer features. See [Features — Northflank](https://northflank.com/features) for more details (not sponsored, author is just a big fan of their platform 😋).
+A powerful option for hosting Dockerized apps. Pipelines (CI/CD) and Templates (quick infrastructure stack replication via IaC) are their killer features. See [Features — Northflank](https://northflank.com/features) for more details (not sponsored, the author is just a big fan of their platform 😋).
 
 <details><summary>Northflank project dashboard screenshot</summary>
 
@@ -134,7 +134,7 @@ Visit https://code-snippet-sharing.nodeexx.com to access the deployed version.
 - Dockerization levels ranging from everything running outside of Docker Compose to everything running inside of it
 - Production-ready SvelteKit app `Dockerfile` with security in mind
 
-Its possible to run the whole local stack with only Node.js, Docker and Docker Compose installed. For example, just run `./scripts/stack/local/all/infra-app/infra-app-seed.js` to start the whole stack and seed the database with some data. Then visit `localhost:3000` 🚀. No need for `npm ci` or other setup to try out the app locally!
+It's possible to run the whole local stack with only Node.js, Docker and Docker Compose installed. For example, just run `./scripts/stack/local/all/infra-app/infra-app-seed.js` to start the whole stack and seed the database with some data. Then visit `localhost:3000` 🚀. No need for `npm ci` or other setup to try out the app locally!
 
 # 📝 Centralized server app config
 
@@ -161,7 +161,7 @@ Enabled JavaScript improves the UX though 😅
 
 # 🛠️ Maintenance mode enabled during deployments
 
-Displays user-friendly message to the user during deployment while user is unable to interact with the app. Useful during automated database backup and migration procedures.
+Displays a user-friendly message to the user during deployment while a user is unable to interact with the app. Useful during automated database backup and migration procedures.
 
 <details><summary>Screenshot of enabled Maintenance mode</summary>
 
@@ -174,7 +174,7 @@ Displays user-friendly message to the user during deployment while user is unabl
 
 # 🔀 Smart redirects for signed-in/sign-out states
 
-For example, when signed-out user requests page that requires authentication, app first redirects user to sign-in page. After user successfully signs-in, app redirects them back to the originally requested page.
+For example, when a signed-out user requests a page that requires authentication, the app first redirects the user to the sign-in page. After the user successfully signs in, the app redirects them back to the originally requested page.
 
 # 📢 Standardized user notifications
 
@@ -190,13 +190,13 @@ For example, when signed-out user requests page that requires authentication, ap
 
 # 🛑 Configured graceful server shutdown
 
-Server part reacts to `SIGINT` and `SIGTERM` signals.
+The server part reacts to `SIGINT` and `SIGTERM` signals.
 
 See `./src/hooks.server.ts` file.
 
 # 🩺 Includes `healthcheck` API endpoint
 
-`GET /api/healthcheck`. Useful for knowing if server part is up and running.
+`GET /api/healthcheck`. Useful for knowing if the server part is up and running.
 
 See `./src/routes/api/healthcheck/+server.ts` file.
 
