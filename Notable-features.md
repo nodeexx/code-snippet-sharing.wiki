@@ -20,7 +20,7 @@
 
 <br />
 <em>Screenshot: Home page with seeded data</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/ffc64cb3-1420-47c6-bf83-96d8a6eb7f8b">
 <br />
 
@@ -30,7 +30,7 @@
 
 <br />
 <em>Screenshot: Location of Playwright report files in GitHub Actions</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/e50dd487-528d-418f-bcfe-043c668b66d5">
 <br />
 
@@ -58,7 +58,7 @@ See [API testing | Playwright](https://playwright.dev/docs/api-testing).
 
 <br />
 <em>Screenshot: Passing component unit tests in VSCode with enabled Wallaby.js</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/b7746a55-ad98-40dd-8ace-623e1d8711ba">
 <br />
 
@@ -82,7 +82,7 @@ See `test:unit:*` commands in `package.json`.
 
 <br />
 <em>Screenshot: Passing jobs inside `ci` GitHub Actions workflow</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/e9ca52eb-aac8-4c48-973b-3e36f9982758">
 <br />
 
@@ -104,7 +104,7 @@ See [Set up a pipeline | Getting Started | Northflank Application docs](https://
 
 <br />
 <em>Screenshot: Successful Production `release` flow Pipeline run</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/ddfc1eae-33d9-444a-a47d-d19e7d39d8e1">
 <br />
 
@@ -128,7 +128,7 @@ A powerful option for hosting Dockerized apps. Pipelines (CI/CD) and Templates (
 
 <br />
 <em>Screenshot: Northflank project dashboard</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/f75f3e0b-9d95-44fd-945d-1e4db71d7322">
 <br />
 
@@ -174,7 +174,7 @@ Displays a user-friendly message to the user during deployment while a user is u
 
 <br />
 <em>Screenshot: Enabled Maintenance mode</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/aeb33419-03bb-41ba-ad73-8568de9000e7">
 <br />
 
@@ -214,7 +214,7 @@ See `./src/routes/api/healthcheck/+server.ts` file.
 
 <br />
 <em>Screenshot: Home page displayed on 320x480 screen</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/40146309-7e4c-4860-b384-6de90e30042a">
 <br />
 
