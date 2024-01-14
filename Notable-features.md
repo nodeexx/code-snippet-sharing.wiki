@@ -5,7 +5,7 @@
 - With data seeding
 - With page objects
 - Scripts for running in different modes (headless and UI modes being the most useful)
-- Generates reports, useful for troubleshooting error in CI
+- Generates reports, useful for troubleshooting test errors in CI
 
 See `./scripts/local/*/playwright/e2e/*.js` scripts. Do `npm ci` (also make sure Docker Compose is installed) and run `./scripts/local/infra-app/playwright/e2e/ui.js` to see awesome Playwright UI mode screen!
 
