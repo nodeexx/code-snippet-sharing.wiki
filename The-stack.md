@@ -34,7 +34,7 @@ Check `package.json` for specific used library/framework versions.
 
 - **Styling**: PostCSS + Tailwind CSS
 - **Component library**: Skeleton
-- **Icon libraries**: Font Awesome icons via Unplugin Icons package
+- **Icon libraries**: Font Awesome icons via `unplugin-icons` package
 - **Fonts**: custom Google Fonts
 - **Form management**: SuperForms
 - **Component testing**: Vitest + Svelte Testing Library
