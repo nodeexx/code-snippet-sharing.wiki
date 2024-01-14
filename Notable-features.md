@@ -172,10 +172,6 @@ Displays user-friendly message to the user during deployment while user is unabl
 
 </details>
 
-TODOs
-
-- [ ] Include a screenshot of maintenance mode
-
 # 🔀 Smart redirects for signed-in/sign-out states
 
 For example, when signed-out user requests page that requires authentication, app first redirects user to sign-in page. After user successfully signs-in, app redirects them back to the originally requested page.
