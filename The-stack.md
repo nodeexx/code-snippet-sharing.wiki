@@ -11,6 +11,8 @@ Check `package.json` for specific used library/framework versions.
 
 ## Common
 
+- **Runtime**: Node.js
+- **Package management**: NPM
 - **Authentication**: Lucia-auth
   - Session ID stored in a Cookie
   - Google Sign-in
