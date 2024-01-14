@@ -11,6 +11,9 @@ Check `package.json` for specific used library/framework versions.
 
 ## Common
 
+- **Programming language**:
+  - **App**: TypeScript
+  - **Scripts**: JavaScript with JSDoc for complex, Bash for simple ones
 - **Runtime**: Node.js
 - **Package management**: NPM
 - **Authentication**: Lucia-auth
