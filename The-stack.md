@@ -11,6 +11,7 @@
 
 - **Authentication**: Lucia-auth
   - Session ID stored in a Cookie
+  - Google Sign-in
 - **Data validation**: Zod
 - **FE/BE communication**: SvelteKit-specific
   - `load` functions for getting data
