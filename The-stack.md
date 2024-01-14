@@ -1,24 +1,25 @@
-# Repository-level
+# General
 
-- CI/CD: GitHub Actions + Northflank Pipelines
+- **Domain hosting**: Hover.com
+- **CI/CD**: GitHub Actions + Northflank Pipelines
+- **Deployment**: Northflank Deployment services
+- **Docker registry**: None (its possible to access images built by Northflank Build services)
 
-# Container-level (container as in C4 model)
+# App parts
 
-**Common**
+## Common
 
-- Authentication: Lucia-auth
+- **Authentication**: Lucia-auth
   - Session ID stored in a Cookie
-- Data validation: Zod
-- FE/BE communication: SvelteKit-specific
+- **Data validation**: Zod
+- **FE/BE communication**: SvelteKit-specific
   - `load` functions for getting data
   - Form actions for mutating data
-- Unit testing: Vitest
-- E2E testing: Playwright
-- Deployment: Northflank Deployment services
-- Process management: Docker + Northflank Deployment services
-- Docker registry: None (its possible to access images built by Northflank Build services)
+- **Unit testing**: Vitest
+- **E2E testing**: Playwright
+- **Process management**: Docker + Northflank Deployment services
 
-**Backend**
+## Backend
 
 - Database: PostgreSQL
   - Local development: Official Docker image
@@ -26,7 +27,7 @@
 - Database communication: Prisma
 - API testing: Playwright API testing
 
-**Frontend**
+## Frontend
 
 - Styling: PostCSS + Tailwind CSS
 - Component library: Skeleton
@@ -34,7 +35,3 @@
 - Fonts: custom Google Fonts
 - Form management: SuperForms
 - Component testing: Vitest + Svelte Testing Library
-
-**Networking**
-
-- Domain hosting: Hover.com
