@@ -200,6 +200,10 @@ See `./src/hooks.server.ts` file.
 
 See `./src/routes/api/healthcheck/+server.ts` file.
 
+# 📐 Responsive app UI
+
+UI should work with screens as narrow as 320px.
+
 # 👨‍💻 Useful VSCode settings and extensions
 
 See template files in `./.vscode` folder.
