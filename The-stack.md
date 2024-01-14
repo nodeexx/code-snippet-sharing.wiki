@@ -4,6 +4,7 @@
 - **CI/CD**: GitHub Actions + Northflank Pipelines
 - **Deployment**: Northflank Deployment services
 - **Docker registry**: None (its possible to access images built by Northflank Build services)
+- **IDE**: Visual Studio Code
 
 # App parts
 
