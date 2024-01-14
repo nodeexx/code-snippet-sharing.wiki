@@ -7,6 +7,8 @@
 
 # App parts
 
+Check `package.json` for specific used library/framework versions.
+
 ## Common
 
 - **Authentication**: Lucia-auth
@@ -32,7 +34,9 @@
 
 - **Styling**: PostCSS + Tailwind CSS
 - **Component library**: Skeleton
-- **Icon libraries**: Unplugin Icons
+- **Icon libraries**: Font Awesome icons via Unplugin Icons package
 - **Fonts**: custom Google Fonts
 - **Form management**: SuperForms
 - **Component testing**: Vitest + Svelte Testing Library
+
+
