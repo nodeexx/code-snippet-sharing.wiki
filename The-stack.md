@@ -24,7 +24,7 @@ Check `package.json` for specific used library/framework versions.
   - `load` functions for getting data
   - Form actions for mutating data
 - **Unit testing**: Vitest
-  - Wallaby.js used for speeding up unit test writing and checking
+  - Wallaby.js used for speeding up unit test writing
 - **E2E testing**: Playwright
   - `git-secret` files with secrets needed for running those tests in CI
 - **Process management**: Docker + Northflank Deployment services
