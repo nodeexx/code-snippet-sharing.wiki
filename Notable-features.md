@@ -1,20 +1,39 @@
+*Hint*: Press ▶ to reveal hidden sections (usually contain screenshots).
+
 # 🎭 E2E testing via Playwright for main happy paths
 
 - Run in UI mode and uncollapse individual tests to understand primary app use-cases
-- Test signed-in and signed-out states
-- With data seeding
 - With page objects
 - Scripts for running in different modes (headless and UI modes being the most useful)
-- Generates reports, useful for troubleshooting test errors in CI
+
+<details><summary>Test signed-in and signed-out states</summary>
+
+<br />
+<em>Screenshot: Playwright UI mode</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/6adf214f-7772-49ed-98bf-c69c7a531a60">
+<br />
+
+</details>
+
+<details><summary>With seed data</summary>
+
+<br />
+<em>Screenshot: Home page with seeded data</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/ffc64cb3-1420-47c6-bf83-96d8a6eb7f8b">
+<br />
+
+</details>
+
+<details><summary>Generates reports, useful for troubleshooting test errors in CI</summary>
+
+<br />
+<em>Screenshot: Location of Playwright report files in GitHub Actions</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/e50dd487-528d-418f-bcfe-043c668b66d5">
+<br />
+
+</details>
 
 See `./scripts/local/*/playwright/e2e/*.js` scripts. Do `npm ci` (also make sure Docker Compose is installed) and run `./scripts/local/infra-app/playwright/e2e/ui.js` to see awesome Playwright UI mode screen!
-
-TODOs
-
-- [ ] Use GitHub Markdown collapsibles: [How to add a collapsible section in markdown.](https://gist.github.com/pierrejoubert73/902cc94d79424356a8d20be2b382e1ab)
-- [ ] Add a screenshot of UI mode with states highlighted to the right
-- [ ] Add a screenshot of a home page with seeded data
-- [ ] Add a screenshot of generate report files in GitHub Actions
 
 # 🌐 API testing via Playwright API testing for main happy paths
 
@@ -31,13 +50,17 @@ See [API testing | Playwright](https://playwright.dev/docs/api-testing).
 - Ability to generate test coverage reports for client and server code
     - Used extensively by the author to ensure good coverage of client and server code using Vitest
 - Contains reusable utilities useful for testing parts of a SvelteKit app
-- Includes configs for Wallaby.js, which substuntially increases the speed of writing client and server unit tests
+
+<details><summary>Includes configs for Wallaby.js, which substuntially increases the speed of writing client and server unit tests</summary>
+
+<br />
+<em>Screenshot: Passing component unit tests in VSCode with enabled Wallaby.js</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/b7746a55-ad98-40dd-8ace-623e1d8711ba">
+<br />
+
+</details>
 
 See `test:unit:*` commands in `package.json`.
-
-TODOs
-
-- [ ] Include a screenshot with of a unit test with enabled Wallaby.js
 
 # 🔄 CI/CD using GitHub Actions and Northflank Pipelines
 
@@ -51,6 +74,15 @@ TODOs
 - Lint unwanted commit message patterns
 - Lint unwanted TODO-style comments
 
+<details><summary>GitHub Actions screenshot</summary>
+
+<br />
+<em>Screenshot: Passing jobs inside `ci` GitHub Actions workflow</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/e9ca52eb-aac8-4c48-973b-3e36f9982758">
+<br />
+
+</details>
+
 See `./.github/workflows/ci.yml` file.
 
 **Northflank Pipelines CI/CD tasks**
@@ -63,10 +95,14 @@ See [Set up a pipeline | Getting Started | Northflank Application docs](https://
 - Database migration
 - Docker image deployment
 
-TODOs
+<details><summary>Northflank Pipeline run screenshot</summary>
 
-- [ ] Include a screenshot of all GitHub CI tasks
-- [ ] Include a screenshot of Northflank Pipeline
+<br />
+<em>Screenshot: Successful Production `release` flow Pipeline run</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/ddfc1eae-33d9-444a-a47d-d19e7d39d8e1">
+<br />
+
+</details>
 
 # 🧹 Comprehensive linting setup
 
@@ -82,11 +118,16 @@ See `lint*` commands in `package.json`.
 
 Powerful option for hosting Dockerized apps. Pipelines (CI/CD) and Templates (quick infrastructure stack replication via IaC) are their killer features. See [Features — Northflank](https://northflank.com/features) for more details (not sponsored, author is just a big fan of their platform 😋).
 
+<details><summary>Northflank project dashboard screenshot</summary>
+
+<br />
+<em>Screenshot: Northflank project dashboard</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/f75f3e0b-9d95-44fd-945d-1e4db71d7322">
+<br />
+
+</details>
+
 Visit https://code-snippet-sharing.nodeexx.com to access the deployed version.
-
-TODOs
-
-- [ ] Include a screenshot of Northflank dashboard
 
 # 🐳 Ability to easily run the whole stack locally with different Dockerization levels
 
