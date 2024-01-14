@@ -200,6 +200,10 @@ See `./src/hooks.server.ts` file.
 
 See `./src/routes/api/healthcheck/+server.ts` file.
 
+# 👨‍💻 Useful VSCode settings and extensions
+
+See template files in `./.vscode` folder.
+
 # 💬 A lot of helpful comments in the codebase
 
 Take them as subjective opinions and observations though, not universal truths 🙂
