@@ -10,7 +10,7 @@
 
 <br />
 <em>Screenshot: Playwright UI mode</em>
-<br />
+<br /><br />
 <img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/6adf214f-7772-49ed-98bf-c69c7a531a60">
 <br />
 
