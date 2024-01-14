@@ -3,7 +3,7 @@
 - **Domain hosting**: Hover.com
 - **CI/CD**: GitHub Actions + Northflank Pipelines
 - **Deployment**: Northflank Deployment services
-- **Docker registry**: None (its possible to access images built by Northflank Build services)
+- **Docker registry**: None (it is possible to access images built by Northflank Build services)
 - **IDE**: Visual Studio Code
 
 # App parts
