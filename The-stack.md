@@ -21,17 +21,17 @@
 
 ## Backend
 
-- Database: PostgreSQL
-  - Local development: Official Docker image
-  - Deployment: Northflank PostgreSQL addon
-- Database communication: Prisma
-- API testing: Playwright API testing
+- **Database**: PostgreSQL
+  - **Local development**: Official Docker image
+  - **Deployment**: Northflank PostgreSQL addon
+- **Database communication**: Prisma
+- **API testing**: Playwright API testing
 
 ## Frontend
 
-- Styling: PostCSS + Tailwind CSS
-- Component library: Skeleton
-- Icon libraries: Unplugin Icons
-- Fonts: custom Google Fonts
-- Form management: SuperForms
-- Component testing: Vitest + Svelte Testing Library
+- **Styling**: PostCSS + Tailwind CSS
+- **Component library**: Skeleton
+- **Icon libraries**: Unplugin Icons
+- **Fonts**: custom Google Fonts
+- **Form management**: SuperForms
+- **Component testing**: Vitest + Svelte Testing Library
