@@ -1,6 +1,6 @@
 # 🎭 E2E testing via Playwright for main happy paths
 
-- Use in UI mode to understand primary app use-cases
+- Run in UI mode and uncollapse individual tests to understand primary app use-cases
 - Test signed-in and signed-out states
 - With data seeding
 - With page objects
