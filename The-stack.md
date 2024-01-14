@@ -15,6 +15,7 @@ Check `package.json` for specific used library/framework versions.
   - **App**: TypeScript
   - **Scripts**: JavaScript with JSDoc for complex, Bash for simple ones
 - **Runtime**: Node.js
+  - `asdf` Runtime Version Manager for switching between Node.js versions
 - **Package management**: NPM
 - **Authentication**: Lucia-auth
   - Session ID stored in a Cookie
