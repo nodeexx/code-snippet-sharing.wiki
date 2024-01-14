@@ -1,3 +1,5 @@
+Hint: Press ▶ to reveal hidden sections (usually contain screenshots).
+
 # General
 
 - **Domain hosting**: Hover.com
@@ -47,3 +49,16 @@ Check `package.json` for specific used library/framework versions.
 - **Fonts**: custom Google Fonts
 - **Form management**: SuperForms
 - **Component testing**: Vitest + Svelte Testing Library
+
+# C4 Deployment diagram
+
+<details><summary>Diagram screenshot</summary>
+
+<br />
+<em>Screenshot: C4 Deployment diagram</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/e90878ee-eb77-404a-97af-759c7739ab20">
+<br />
+
+</details>
+
+See [The C4 model for visualising software architecture](https://c4model.com/#DeploymentDiagram) for more details regarding this diagram type.
