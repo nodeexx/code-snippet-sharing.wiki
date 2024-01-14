@@ -20,7 +20,7 @@ Check `package.json` for specific used library/framework versions.
   - Form actions for mutating data
 - **Unit testing**: Vitest
 - **E2E testing**: Playwright
-  - Git secret files with secrets needed for running those tests in CI
+  - `git-secret` files with secrets needed for running those tests in CI
 - **Process management**: Docker + Northflank Deployment services
 
 ## Backend
@@ -30,7 +30,7 @@ Check `package.json` for specific used library/framework versions.
   - **Deployment**: Northflank PostgreSQL addon
 - **Database communication**: Prisma
 - **API testing**: Playwright API testing
-  - Git secret files with secrets needed for running those tests in CI
+  - `git-secret` files with secrets needed for running those tests in CI
 
 ## Frontend
 
