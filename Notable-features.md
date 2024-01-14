@@ -26,7 +26,7 @@ See [API testing | Playwright](https://playwright.dev/docs/api-testing).
 
 # 🧪 Unit tests via Vitest and Svelte testing library
 
-- Use to understand use-cases of each code part
+- Inspect `*.node-test.ts` and `*.dom-test.ts` files to understand use-cases of each code part
 - Useful as a reference of how to unit test specific parts of a SvelteKit app
 - Ability to generate test coverage reports for client and server code
     - Used extensively by the author to ensure good coverage of client and server code using Vitest
