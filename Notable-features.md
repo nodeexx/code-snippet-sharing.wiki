@@ -51,7 +51,7 @@ See [API testing | Playwright](https://playwright.dev/docs/api-testing).
     - Used extensively by the author to ensure good coverage of client and server code using Vitest
 - Contains reusable utilities useful for testing parts of a SvelteKit app
 
-<details><summary>Includes configs for Wallaby.js, which substuntially increases the speed of writing client and server unit tests</summary>
+<details><summary>Includes configs for Wallaby.js, which substuntially increases the speed of writing client and server unit tests (not sponsored, author is just a big fan of their products 😋)</summary>
 
 <br />
 <em>Screenshot: Passing component unit tests in VSCode with enabled Wallaby.js</em>
@@ -163,6 +163,15 @@ Enabled JavaScript improves the UX though 😅
 
 Displays user-friendly message to the user during deployment while user is unable to interact with the app. Useful during automated database backup and migration procedures.
 
+<details><summary>Screenshot of enabled Maintenance mode</summary>
+
+<br />
+<em>Screenshot: Enabled Maintenance mode</em>
+<img src="https://github.com/nodeexx/code-snippet-sharing/assets/156369338/aeb33419-03bb-41ba-ad73-8568de9000e7">
+<br />
+
+</details>
+
 TODOs
 
 - [ ] Include a screenshot of maintenance mode
@@ -191,7 +200,7 @@ See `./src/hooks.server.ts` file.
 
 # 🩺 Includes `healthcheck` API endpoint
 
-`GET /api/healthcheck`
+`GET /api/healthcheck`. Useful for knowing if server part is up and running.
 
 See `./src/routes/api/healthcheck/+server.ts` file.
 
