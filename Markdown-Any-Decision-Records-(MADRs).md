@@ -2,7 +2,7 @@ See [About MADR | MADR](https://adr.github.io/madr/) for more details.
 
 **List of MADRs**
 
-- ...
+- MADR001 - Use ... as an analytics tool
 
 **Additional sources**
 
