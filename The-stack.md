@@ -18,10 +18,13 @@ Check `package.json` for specific used library/framework versions.
 - **Runtime**: Node.js
   - `asdf` Runtime Version Manager for switching between Node.js versions
 - **Package management**: NPM
+- **Framework**: SvelteKit
+  - SSR mode
 - **Authentication**: Lucia-auth
   - Session ID stored in a Cookie
   - Google Sign-in
-- **Data validation**: Zod
+- **Data validation**: Superforms + Zod
+  - Both client-side and server-side form data validation
 - **FE/BE communication**: SvelteKit-specific
   - `load` functions for getting data
   - Form actions for mutating data
